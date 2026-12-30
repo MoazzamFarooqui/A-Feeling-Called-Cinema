@@ -152,7 +152,7 @@ downloaded once and cached.
 ## Notebook: Data Preparation & Modelling
 
 `CT24068.ipynb` is the analysis notebook behind the dataset and the
-hidden-gem classifier. It is **separate from the Streamlit frontend**:
+hidden-gem classifier. It is separate from the Streamlit frontend:
 
 - **Notebook (`CT24068.ipynb`):** Phase 1 and Phase 2: dataset provenance,
   feature and target understanding, data-quality checks, cleaning,
