@@ -16,6 +16,7 @@ The project is a **Streamlit app** that exposes all seven recommendation tools.
 - [Project Structure](#project-structure)
 - [Installation](#installation)
 - [Running the App](#running-the-app)
+- [Notebook: Data Preparation & Modelling](#notebook-data-preparation--modelling)
 - [Usage Guide](#usage-guide)
 - [Screenshots](#screenshots)
 - [Contributing](#contributing)
@@ -76,9 +77,10 @@ and ranking logic all live in this repository.
 
 ```text
 .
-├── app.py                      # Streamlit application
+├── app.py                      # Streamlit application (frontend)
 ├── src/recommender.py          # Recommendation engine (all seven tools)
-├── data/processed/             # Dataset, embeddings, and embedding ids
+├── CT24068.ipynb               # Notebook: cleaning, preprocessing, and modelling
+├── data/processed/             # Dataset, embeddings, and notebook outputs
 ├── tests/                      # Engine, edge-case, and Streamlit tests
 ├── .streamlit/config.toml      # Streamlit theme
 └── requirements.txt
@@ -125,6 +127,30 @@ Open [http://localhost:8501](http://localhost:8501). The sidebar lists the seven
 tools; the landing page shows an overview and live hidden gems. An internet
 connection is needed only on the first mood search, when the MiniLM model is
 downloaded once and cached.
+
+## Notebook: Data Preparation & Modelling
+
+`CT24068.ipynb` is the analysis notebook behind the dataset and the
+hidden-gem classifier. It is **separate from the Streamlit frontend**:
+
+- **Notebook (`CT24068.ipynb`):** Phase 1 and Phase 2 — dataset provenance,
+  feature and target understanding, data-quality checks, cleaning,
+  preprocessing, feature selection, train/test splitting, class-imbalance
+  handling, and training, comparing, tuning, and evaluating the hidden-gem
+  models. It writes its derived files to `data/processed/` (for example
+  `Movies_cleaned.csv`, `Movies_model_features.csv`, and the `phase2_*.csv`
+  results), saves the final model under `models/`, and writes figures under
+  `eda_output/`.
+- **Frontend (`app.py`, `src/recommender.py`):** the interactive Streamlit app.
+  It loads the processed catalogue (`data/processed/movies_clean_v2.csv`) and
+  the precomputed embeddings (`embeddings.npy`, `embedding_ids.npy`) to serve
+  the seven recommendation tools. It does not import the notebook or depend on
+  the trained hidden-gem classifier at runtime.
+
+Running the notebook is optional for using the app. If you do run it, it
+expects the untouched raw file at `data/raw/Imdb Movie Dataset.csv` (not
+committed) and the working catalogue at
+`data/processed/movies_clean_v2.csv`.
 
 ## Usage Guide
 
