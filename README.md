@@ -28,8 +28,6 @@
 
 ---
 
-The project is a **Streamlit app** that exposes all seven recommendation tools.
-
 ## Table of Contents
 
 - [Project Overview](#project-overview)
