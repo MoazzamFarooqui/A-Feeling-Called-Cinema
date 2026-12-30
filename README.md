@@ -1,9 +1,32 @@
-# A Feeling Called Cinema
+<h1 align="center">A Feeling Called Cinema</h1>
 
-A content-based film recommender built on 25,706 movies and 384-dimensional
-semantic embeddings. Instead of scrolling through genres, you describe the
-feeling, the time you have, the group you are watching with, or the film you
-already love — and the engine finds what fits.
+<h3 align="center">Describe the feeling. Set the time. Find your film.</h3>
+
+<p align="center">
+  A content-based film recommender built on 25,706 movies and 384-dimensional semantic embeddings.
+  Instead of scrolling through genres, you describe the feeling, the time you have, the group you are
+  watching with, or the film you already love, and the engine finds what fits.
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-339933?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+"></a>
+  <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-1.66+-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit 1.66+"></a>
+  <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/pandas-2.0+-6366F1?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas 2.0+"></a>
+  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-1.26+-4479A1?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy 1.26+"></a>
+  <br>
+  <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"><img src="https://img.shields.io/badge/Sentence_Transformers-MiniLM-8E75B2?style=for-the-badge&logo=huggingface&logoColor=white" alt="Sentence Transformers MiniLM"></a>
+  <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"></a>
+  <a href="CT24068.ipynb"><img src="https://img.shields.io/badge/Jupyter-Notebook-DA5B0B?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"></a>
+  <a href="#project-overview"><img src="https://img.shields.io/badge/Search-Cosine_Similarity-06B6D4?style=for-the-badge" alt="Search by cosine similarity"></a>
+  <br>
+  <a href="#project-overview"><img src="https://img.shields.io/badge/Movies-25%2C706-EA4B71?style=for-the-badge" alt="25,706 movies"></a>
+  <a href="#project-overview"><img src="https://img.shields.io/badge/Embeddings-384D-000000?style=for-the-badge" alt="384-dimensional embeddings"></a>
+  <a href="#features"><img src="https://img.shields.io/badge/Tools-7-D9B500?style=for-the-badge" alt="7 recommendation tools"></a>
+  <a href="tests"><img src="https://img.shields.io/badge/Tests-pytest-2088FF?style=for-the-badge&logo=pytest&logoColor=white" alt="Tests with pytest"></a>
+  <a href="#features"><img src="https://img.shields.io/badge/Status-Completed-44CC11?style=for-the-badge" alt="Status: completed"></a>
+</p>
+
+---
 
 The project is a **Streamlit app** that exposes all seven recommendation tools.
 
@@ -133,7 +156,7 @@ downloaded once and cached.
 `CT24068.ipynb` is the analysis notebook behind the dataset and the
 hidden-gem classifier. It is **separate from the Streamlit frontend**:
 
-- **Notebook (`CT24068.ipynb`):** Phase 1 and Phase 2 — dataset provenance,
+- **Notebook (`CT24068.ipynb`):** Phase 1 and Phase 2: dataset provenance,
   feature and target understanding, data-quality checks, cleaning,
   preprocessing, feature selection, train/test splitting, class-imbalance
   handling, and training, comparing, tuning, and evaluating the hidden-gem
@@ -154,20 +177,20 @@ committed) and the working catalogue at
 
 ## Usage Guide
 
-1. **Mood to Scene** — Describe a feeling, not a genre, e.g. "a quiet film about
+1. **Mood to Scene:** Describe a feeling, not a genre, e.g. "a quiet film about
    grief by the sea". Choose how many results you want, then search.
-2. **Watch Party** — Pick one to five films your group loves, optionally set a
+2. **Watch Party:** Pick one to five films your group loves, optionally set a
    maximum runtime and shared genre, then find the film everyone can agree on.
-3. **Time Budget & Bedtime** — Enter the minutes available and your start time.
+3. **Time Budget & Bedtime:** Enter the minutes available and your start time.
    Enable calm-only if it is close to bedtime. Every card shows when the film ends.
-4. **Double Feature** — Choose a film and a mode: **mirror** finds a kindred film
+4. **Double Feature:** Choose a film and a mode: **mirror** finds a kindred film
    from another decade, while **contrast** finds a shared genre with the opposite
    intensity.
-5. **Cultural Bridge** — Choose a film to see international films that share its
+5. **Cultural Bridge:** Choose a film to see international films that share its
    emotional and narrative fingerprint, with language badges.
-6. **Era Machine** — Choose a film and a decade to find its closest contemporaries
+6. **Era Machine:** Choose a film and a decade to find its closest contemporaries
    from that era.
-7. **Hidden Gems** — Filter by genre and year range, then browse films ranked by
+7. **Hidden Gems:** Filter by genre and year range, then browse films ranked by
    gem score: strong ratings, low popularity.
 
 ## Screenshots
